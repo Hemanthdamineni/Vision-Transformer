@@ -1,0 +1,9 @@
+Parameter,Value
+Input Shape,"(32, 32, 3)"
+Resized Image Size,72x72
+Patch Size,6x6
+Number of Patches,144
+Projection Dimensions,64
+Attention Heads,4
+Transformer Layers,8
+MLP Head Units,"[2048, 1024]"

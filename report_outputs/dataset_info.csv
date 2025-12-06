@@ -1,0 +1,9 @@
+Property,Value
+Training Samples,"50,000"
+Test Samples,"10,000"
+Image Height,32
+Image Width,32
+Channels,3
+Classes,10
+Data Type,uint8
+Pixel Range,"[0, 255]"

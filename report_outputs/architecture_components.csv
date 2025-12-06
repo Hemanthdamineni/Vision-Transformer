@@ -1,0 +1,8 @@
+Component,Purpose,Output_Shape
+Patches Layer,Extract image patches,"(batch_size, 144, 108)"
+PatchEncoder Layer,Linear projection + positional encoding,"(batch_size, 144, 64)"
+Multi-Head Attention,Self-attention mechanism,"(batch_size, 144, 64)"
+Layer Normalization,Normalize layer inputs,"(batch_size, 144, 64)"
+MLP Block,Feed-forward neural network,"(batch_size, 144, 64)"
+Global Average Pooling,Aggregate patch representations,"(batch_size, 64)"
+Classification Head,Final classification layer,"(batch_size, 10)"

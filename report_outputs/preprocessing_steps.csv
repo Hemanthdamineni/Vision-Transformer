@@ -1,0 +1,6 @@
+Step,Description,Parameters
+1. Normalization,Normalize pixel values,"mean=0, std=1"
+2. Resizing,Resize to 72x72,72x72 pixels
+3. Random Flip,Horizontal flips,horizontal only
+4. Random Rotation,Small rotations,±2%
+5. Random Zoom,Zoom in/out,±20%
